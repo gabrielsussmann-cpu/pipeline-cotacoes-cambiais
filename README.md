@@ -2,7 +2,7 @@
 
 Projeto desenvolvido no **MBA Data Engineering - Projeto Final**, com objetivo de criar um **pipeline de ingestão, transformação, carga e análise de cotações cambiais**, enriquecido com **insights automáticos gerados via LLM (Google Gemini)**.
 
-Autor: **Gabriel Morais Simonini Sussmann**  
+Autor: **Gabriel Morais Simonini Sussmann**, **Bruno Boggio**, **Nelson Reis** **e** **Denis Varela** 
 Versão: **2.0 - com configuração automática do `.env`**
 
 ---
