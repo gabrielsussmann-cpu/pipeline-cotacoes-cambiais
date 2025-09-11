@@ -14,7 +14,7 @@ Versão: **2.0 - com configuração automática do `.env`**
   - **RAW** (JSON)  
   - **SILVER** (CSV)  
   - **GOLD** (Parquet otimizado)  
-- **Análise inteligente** com geração de insights automáticos (LLM via API Google/OpenAI)  
+- **Análise inteligente** com geração de insights automáticos (LLM via API Google)  
 - **Visualizações interativas** com Plotly (gráficos de barras, pizza e estatísticas resumidas)  
 - **Configuração automática do arquivo `.env`** (com atualização de chaves diretamente do script)  
 
