@@ -1,6 +1,6 @@
 # 📊 Pipeline de Cotações Cambiais com Python + LLM (Google Colab)
 
-Projeto desenvolvido no **MBA Data Engineering - Projeto Final**, com objetivo de criar um **pipeline de ingestão, transformação, carga e análise de cotações cambiais**, enriquecido com **insights automáticos gerados via LLM (Google Gemini/OpenAI)**.
+Projeto desenvolvido no **MBA Data Engineering - Projeto Final**, com objetivo de criar um **pipeline de ingestão, transformação, carga e análise de cotações cambiais**, enriquecido com **insights automáticos gerados via LLM (Google Gemini)**.
 
 Autor: **Gabriel Morais Simonini Sussmann**  
 Versão: **2.0 - com configuração automática do `.env`**
